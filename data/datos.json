@@ -62,6 +62,18 @@
         "Desarrollo de módulos de usuarios, roles y permisos.",
         "Diseño e implementación de la base de datos relacional con MySQL."
       ]
+    },
+    {
+      "empresa": "Olamtex S.A. de C.V.",
+      "cargo": "Supervsor de Producción",
+      "periodo": "2026 – Actualidad",
+      "ubicacion": "Tehuacán, Puebla",
+      "logros": [
+        "Supervisión de Operarios del area de producción.",
+        "Funcionamiento de de la mquinaria y equipos de producción.",
+        "Reportes de productividad durante el turno.",
+        "Adminatración y asignación de tareas a los operarios."
+      ]
     }
   ],
   "formacion": [
