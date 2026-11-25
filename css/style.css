@@ -13,11 +13,12 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
 }
 
 body {
     margin: 0;
-    padding-top: 0px;
+    padding-top: 4.5rem;
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     background: var(--bg);
     color: var(--text);
@@ -26,6 +27,27 @@ body {
 
 section {
     padding: 90px 0;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 1100;
+    top: .5rem;
+    left: .5rem;
+    padding: .65rem 1rem;
+    color: #fff;
+    background: var(--primary-dark);
+    border-radius: .5rem;
+    transform: translateY(-150%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
 }
 
 .navbar {
@@ -46,7 +68,7 @@ section {
 }
 
 #inicio {
-    min-height: 100vh;
+    min-height: calc(100vh - 4.5rem);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -116,6 +138,30 @@ h5 {
 .proyecto-card-img {
     height: 220px;
     object-fit: cover;
+}
+
+.proyectos-intro {
+    max-width: 760px;
+}
+
+.proyectos-buscador {
+    max-width: 640px;
+    margin-inline: auto;
+}
+
+.proyectos-buscador .form-control {
+    min-height: 48px;
+    border-radius: 12px;
+}
+
+.formacion-logo {
+    width: auto;
+    max-height: 100px;
+    object-fit: contain;
+}
+
+[hidden] {
+    display: none !important;
 }
 
 .badge {
@@ -222,7 +268,7 @@ h5 {
     }
 
     .hero-card {
-        padding: 2rem;
+        padding: 1.5rem;
     }
 
     .perfil-img {
@@ -242,4 +288,15 @@ h5 {
         left: -1.3rem;
     }
 
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Jesús Ramírez León | Desarrollador Full Stack",
-  "short_name": "<JRL>",
-  "description": "Portafolio profesional de Jesús Ramírez León, desarrollador Full Stack especializado en Java, Spring Boot, Node.js yGraphQL ",
+  "short_name": "Jesús Ramírez",
+  "description": "Portafolio de Jesús Ramírez León, desarrollador Full Stack especializado en Java, Spring Boot, Node.js y GraphQL.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

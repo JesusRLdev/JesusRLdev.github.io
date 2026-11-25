@@ -3,7 +3,7 @@
     {
       "empresa": "Dharma Software / dharma GPL · Freelance",
       "cargo": "Desarrollador Full Stack",
-      "periodo": "2013-03-14 – 20221-11-25",
+      "periodo": "2013-03-14 – 2021-11-25",
       "ubicacion": "Tehuacán, Puebla",
       "logros": [
         "Desarrollo e implementación de sistemas web a medida para clientes locales.",
@@ -69,10 +69,10 @@
       "periodo": "2026 – Actualidad",
       "ubicacion": "Tehuacán, Puebla",
       "logros": [
-        "Supervisión de Operarios del area de producción.",
-        "Funcionamiento de de la mquinaria y equipos de producción.",
-        "Reportes de productividad durante el turno.",
-        "Adminatración y asignación de tareas a los operarios."
+        "Supervisión de operarios del área de producción.",
+        "Supervisión del funcionamiento de la maquinaria y los equipos de producción.",
+        "Elaboración de reportes de productividad durante el turno.",
+        "Administración y asignación de tareas a los operarios."
       ]
     }
   ],
@@ -81,7 +81,7 @@
       "titulo": "Ingeniería en Sistemas Computacionales",
       "institucion": "Instituto de Estudios Superiores del Estado (IESE)",
       "periodo": "2008 – 2013",
-      "imagen": "../img/iese.png"
+      "imagen": "img/iese.png"
     }
   ],
   "habilidades": {
@@ -139,7 +139,7 @@
         "Debian",
         "Git"
       ],
-      "imagen": "../img/proyectos/bmc-amozoc.png",
+      "imagen": "img/proyectos/bmc-amozoc.png",
       "url": "https://bmc-amozoc.com.mx/"
     },
     {
@@ -159,7 +159,7 @@
         "JavaScript",
         "Git"
       ],
-      "imagen": "../img/proyectos/serves.png",
+      "imagen": "img/proyectos/serves.png",
       "url": "https://serves.metrologiaaplicada.com/ServesTodo/serves_vistas/login.html"
     },
     {
@@ -174,7 +174,7 @@
         "C#",
         "MySQL"
       ],
-      "imagen": "../img/proyectos/default.png",
+      "imagen": "img/proyectos/default.png",
       "url": ""
     },
     {
@@ -188,9 +188,9 @@
       "tecnologias": [
         "Computadoras",
         "Software educativo",
-        "Cabliado estructurado"
+        "Cableado estructurado"
       ],
-      "imagen": "../img/proyectos/esc-prim-emancipacion.jpeg",
+      "imagen": "img/proyectos/esc-prim-emancipacion.jpeg",
       "url": ""
     }
   ]

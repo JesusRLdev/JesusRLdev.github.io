@@ -1,3 +1,5 @@
+import { escapeHtml, safeExternalUrl } from './html.js';
+
 export default class Proyectos {
 
     constructor(datos = {}) {
@@ -11,37 +13,18 @@ export default class Proyectos {
         this.tecnologias = Array.isArray(datos.tecnologias)
             ? datos.tecnologias
             : (datos.tecnologias ? [datos.tecnologias] : []);
-        this.imagen = datos.imagen ?? 'img/proyectos/default.png';
+        this.imagen = datos.imagen || 'img/proyectos/default.png';
         this.url = datos.url ?? '';
-    }
-
-    static async obtenerProyectos() {
-        try {
-            const response = await fetch('./data/datos.json');
-
-            if (!response.ok) {
-                throw new Error(`Error ${response.status}: No fue posible cargar los proyectos.`);
-            }
-
-            const data = await response.json();
-
-            return (data.proyectos || []).map(
-                proyecto => new Proyectos(proyecto)
-            );
-
-        } catch (error) {
-            console.error('Error al obtener los proyectos:', error);
-            return [];
-        }
     }
 
     crearBadgesTecnologias() {
         if (!this.tecnologias.length) return '';
 
         return this.tecnologias
-            .sort()
+            .slice()
+            .sort((a, b) => a.localeCompare(b, 'es'))
             .map(tecnologia =>
-                `<span class="badge bg-light text-dark border me-1 mb-1">${tecnologia}</span>`
+                `<span class="badge bg-light text-dark border me-1 mb-1">${escapeHtml(tecnologia)}</span>`
             )
             .join('');
     }
@@ -57,12 +40,14 @@ export default class Proyectos {
             'Finalizado': 'secondary'
         }[this.estado] || 'secondary';
 
-        return `<span class="badge bg-${clase}">${this.estado}</span>`;
+        return `<span class="badge bg-${clase}">${escapeHtml(this.estado)}</span>`;
     }
 
     crearBoton() {
 
-        if (!this.url) {
+        const url = safeExternalUrl(this.url);
+
+        if (!url) {
             return `
                 <span class="badge bg-secondary mt-auto align-self-start">
                     Proyecto privado
@@ -71,7 +56,7 @@ export default class Proyectos {
         }
 
         return `
-            <a href="${this.url}"
+            <a href="${escapeHtml(url)}"
                target="_blank"
                rel="noopener noreferrer"
                class="btn btn-primary mt-auto align-self-start">
@@ -85,28 +70,31 @@ export default class Proyectos {
         return `
             <div class="col-lg-6 mb-4">
 
-                <article class="card proyecto-card shadow-sm border-0 h-100">
+                <article class="card proyecto-card shadow-sm border-0 h-100"
+                    aria-label="${escapeHtml(this.nombre)}">
 
                     <img
-                        src="${this.imagen}"
+                        src="${escapeHtml(this.imagen)}"
                         class="card-img-top proyecto-card-img"
-                        alt="Captura del proyecto ${this.nombre}"
+                        alt="Captura del proyecto ${escapeHtml(this.nombre)}"
+                        width="800"
+                        height="450"
                         loading="lazy">
 
                     <div class="card-body d-flex flex-column">
 
                         <h3 class="card-title h4 mb-2">
-                            ${this.nombre}
+                            ${escapeHtml(this.nombre)}
                         </h3>
 
                         <div class="mb-3">
 
                             ${this.rol
-                                ? `<div class="small text-muted">${this.rol}</div>`
+                                ? `<div class="small text-muted">${escapeHtml(this.rol)}</div>`
                                 : ''}
 
                             ${this.periodo
-                                ? `<div class="small text-muted">${this.periodo}</div>`
+                                ? `<div class="small text-muted">${escapeHtml(this.periodo)}</div>`
                                 : ''}
 
                             ${this.crearEstado()}
@@ -117,20 +105,20 @@ export default class Proyectos {
                             ? `
                                 <div class="alert alert-light py-2">
                                     <strong>Problema</strong><br>
-                                    ${this.problema}
+                                    ${escapeHtml(this.problema)}
                                 </div>
                               `
                             : ''}
 
                         <p class="card-text flex-grow-1">
-                            ${this.descripcion}
+                            ${escapeHtml(this.descripcion)}
                         </p>
 
                         ${this.resultado
                             ? `
                                 <div class="alert alert-success py-2">
                                     <strong>Resultado</strong><br>
-                                    ${this.resultado}
+                                    ${escapeHtml(this.resultado)}
                                 </div>
                               `
                             : ''}

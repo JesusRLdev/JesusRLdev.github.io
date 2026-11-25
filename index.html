@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 
 <head>
     <meta charset="UTF-8">
@@ -15,8 +15,11 @@
         content="Jesús Ramírez León, desarrollador Full Stack, portafolio profesional, Java, Spring Boot, Node.js, soluciones digitales, sistemas empresariales, Puebla, Tehuacán">
 
     <meta name="author" content="Jesús Ramírez León">
-    <meta name="language" content="es-MX">
+    <meta name="robots" content="index,follow,max-image-preview:large">
     <meta name="theme-color" content="#0D1117">
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preload" as="image" href="img/perfil.png">
 
     <!-- URL canónica -->
     <link rel="canonical" href="https://jesusrldev.github.io/">
@@ -57,6 +60,7 @@
       "url":"https://jesusrldev.github.io/",
       "image":"https://jesusrldev.github.io/img/perfil.png",
       "jobTitle":"Desarrollador Full Stack",
+      "description":"Desarrollador Full Stack en Tehuacán, Puebla, especializado en sistemas empresariales, aplicaciones web, APIs y paneles administrativos.",
       "email":"mailto:jesus.ramirez.leon.1@gmail.com",
       "telephone":"+52 2382092991",
       "address":{
@@ -81,7 +85,12 @@
         "Sails",
         "Git",
         "Bootstrap"
-      ]
+      ],
+      "hasOccupation":{
+        "@type":"Occupation",
+        "name":"Desarrollador Full Stack",
+        "skills":"Java, Spring Boot, Node.js, GraphQL, JavaScript, MariaDB y desarrollo de sistemas empresariales"
+      }
     }
     </script>
 
@@ -90,18 +99,22 @@
     <link rel="stylesheet" href="css/style.css">
 
     <!-- JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script type="module" src="js/index.js"></script>
 
 </head>
 
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow fixed-top">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow fixed-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#inicio">Jesús Ramírez León</a>
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span
-                    class="navbar-toggler-icon"></span></button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="menu">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
@@ -116,20 +129,21 @@
         </div>
     </nav>
 
-    <main>
+    <main id="contenido">
 
         <section id="inicio">
             <div class="container">
                 <div class="hero-card rounded-4 shadow-lg p-5 text-center">
 
-                    <img src="img/perfil.png" class="rounded-circle perfil-img shadow mb-4" alt="Jesús Ramírez León">
+                    <img src="img/perfil.png" class="rounded-circle perfil-img shadow mb-4" alt="Retrato de Jesús Ramírez León"
+                        width="180" height="180" fetchpriority="high">
 
-                    <h1 class="display-4 fw-bold">Desarrollador Full Stack que crea soluciones digitales para empresas</h1>
+                    <h1 class="display-4 fw-bold">Desarrollador Full Stack especializado en sistemas empresariales y aplicaciones web</h1>
 
                     <p class="lead mb-1"><strong>Sistemas empresariales • APIs • Paneles administrativos • Experiencias web</strong></p>
 
                     <p class="text-secondary">
-                         Jesús Ramírez León
+                        Jesús Ramírez León · Tehuacán, Puebla
                     </p>
 
                     <p class="lead mx-auto" style="max-width:850px">
@@ -143,19 +157,19 @@
                             <h2 class="text-primary">12+</h2><small>Años desarrollando software</small>
                         </div>
                         <div class="col-6 col-md-3">
-                            <h2 class="text-primary">5+</h2><small>Experiencia profesional</small>
+                            <h2 class="text-primary">5+</h2><small>Años de experiencia profesional</small>
                         </div>
                         <div class="col-6 col-md-3 mt-3 mt-md-0">
-                            <h2 class="text-primary">15+</h2><small>Proyectos dando soluciones</small>
+                            <h2 class="text-primary">15+</h2><small>Proyectos realizados</small>
                         </div>
                         <div class="col-6 col-md-3 mt-3 mt-md-0">
                             <h2 class="text-primary">100%</h2><small>Reales y confiables</small>
                         </div>
                     </div>
 
-                    <div class="mt-5">
+                    <div class="mt-5 d-flex flex-wrap justify-content-center gap-3">
                         <a class="btn btn-dark btn-lg" href="#proyectos">Ver proyectos</a>
-                        <a class="btn btn-primary btn-lg ms-2" download href="data/cv_Jesus_Ramirez.pdf">Descargar CV</a>
+                        <a class="btn btn-primary btn-lg" download href="data/cv_Jesus_Ramirez.pdf">Descargar CV</a>
                     </div>
 
                 </div>
@@ -175,28 +189,433 @@
         <section id="experiencia" class="py-5 bg-light">
             <div class="container">
                 <h2 class="text-center mb-5">Experiencia</h2>
-                <div id="listaExperiencia"></div>
+                <div id="listaExperiencia" class="timeline">
+                    <!-- EXPERIENCIA:INICIO -->
+<article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+                <h3 class="h5 mb-1">Supervisor de Producción</h3>
+                <p class="text-muted mb-2">
+                    <strong>Olamtex S.A. de C.V.</strong><br>
+                    2026 – Actualidad<br>
+                    Tehuacán, Puebla
+                </p>
+                <ul class="mb-0"><li>Supervisión de operarios del área de producción.</li><li>Supervisión del funcionamiento de la maquinaria y los equipos de producción.</li><li>Elaboración de reportes de productividad durante el turno.</li><li>Administración y asignación de tareas a los operarios.</li></ul>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+                <h3 class="h5 mb-1">Líder de Proyecto y Desarrollador Full Stack</h3>
+                <p class="text-muted mb-2">
+                    <strong>BMC Amozoc</strong><br>
+                    2025-08 – 2025-10<br>
+                    Amozoc, Puebla
+                </p>
+                <ul class="mb-0"><li>Participación en la captación de nuevos clientes para la empresa.</li><li>Desarrollo del sitio corporativo con panel administrativo para la gestión de contenido.</li><li>Implementación de módulos de autenticación, usuarios, roles y permisos.</li><li>Despliegue de la aplicación en ambiente de producción.</li></ul>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+                <h3 class="h5 mb-1">Ingeniero de Sistemas</h3>
+                <p class="text-muted mb-2">
+                    <strong>Escuela primaria Emancipación</strong><br>
+                    2024-01-04 – 2025-10-06<br>
+                    Puebla, Puebla
+                </p>
+                <ul class="mb-0"><li>Implementación de una sala de computación equipada con computadoras y software educativo.</li><li>Capacitación al personal docente para integrar la tecnología en sus métodos de enseñanza.</li><li>Cableado estructurado para conectar los equipos de cómputo.</li><li>Configuración de la red local y acceso a internet para los equipos de cómputo.</li></ul>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+                <h3 class="h5 mb-1">Programador Full Stack</h3>
+                <p class="text-muted mb-2">
+                    <strong>Metrología Aplicada S.A. de C.V.</strong><br>
+                    2022-01-30 – 2025-10-06<br>
+                    Tehuacán, Puebla
+                </p>
+                <ul class="mb-0"><li>Desarrollo y mantenimiento del sistema ServES para la administración de servicios especializados.</li><li>Implementación de nuevos módulos con roles y permisos por usuario.</li><li>Diseño de nuevas tablas, relaciones y consultas SQL para nuevas funcionalidades.</li><li>Mantenimiento evolutivo y correctivo de aplicaciones empresariales.</li><li>Despliegue y mantenimiento de aplicaciones en servidores Ubuntu con Apache y Tomcat 7.</li></ul>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+                <h3 class="h5 mb-1">Desarrollador Full Stack</h3>
+                <p class="text-muted mb-2">
+                    <strong>Dharma Software / dharma GPL · Freelance</strong><br>
+                    2013-03-14 – 2021-11-25<br>
+                    Tehuacán, Puebla
+                </p>
+                <ul class="mb-0"><li>Desarrollo e implementación de sistemas web a medida para clientes locales.</li><li>Diseño e implementación de bases de datos relacionales con MariaDB.</li><li>Despliegue y mantenimiento de aplicaciones en servidores Linux (Debian y Ubuntu) utilizando Apache.</li><li>Desarrollo de soluciones utilizando Java, Spring Boot, Node.js, GraphQL y JavaScript.</li><li>Implementación de paneles administrativos con autenticación, usuarios, roles y permisos.</li></ul>
+            </div>
+        </article>
+        <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+                <h3 class="h5 mb-1">Pasante de Desarrollo de Sistemas</h3>
+                <p class="text-muted mb-2">
+                    <strong>Escuela Secundaria Jorge L. Tamayo</strong><br>
+                    2012 – 2013<br>
+                    Tehuacán, Puebla
+                </p>
+                <ul class="mb-0"><li>Desarrollo de un sistema de inventario para el control de equipos de cómputo por aula.</li><li>Implementación del registro del estado de los equipos por turno.</li><li>Control del historial y fechas de mantenimiento de los equipos.</li><li>Desarrollo de módulos de usuarios, roles y permisos.</li><li>Diseño e implementación de la base de datos relacional con MySQL.</li></ul>
+            </div>
+        </article>
+                    <!-- EXPERIENCIA:FIN -->
+                </div>
             </div>
         </section>
 
         <section id="habilidades" class="py-5">
             <div class="container">
                 <h2 class="text-center mb-5">Habilidades</h2>
-                <div class="row" id="listaHabilidades"></div>
+                <div class="row" id="listaHabilidades">
+                    <!-- HABILIDADES:INICIO -->
+<div class="col-md-6 col-lg-3 mb-4">
+            <article class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="h6 text-uppercase text-muted mb-3">Backend</h3>
+                    <span class="badge bg-light text-dark border me-1 mb-1">Java</span><span class="badge bg-light text-dark border me-1 mb-1">Spring Boot</span><span class="badge bg-light text-dark border me-1 mb-1">Node.js</span><span class="badge bg-light text-dark border me-1 mb-1">GraphQL</span><span class="badge bg-light text-dark border me-1 mb-1">Maven</span>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+            <article class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="h6 text-uppercase text-muted mb-3">Frontend</h3>
+                    <span class="badge bg-light text-dark border me-1 mb-1">JavaScript</span><span class="badge bg-light text-dark border me-1 mb-1">HTML5</span><span class="badge bg-light text-dark border me-1 mb-1">CSS3</span><span class="badge bg-light text-dark border me-1 mb-1">Bootstrap</span><span class="badge bg-light text-dark border me-1 mb-1">jQuery</span>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+            <article class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="h6 text-uppercase text-muted mb-3">Bases de datos</h3>
+                    <span class="badge bg-light text-dark border me-1 mb-1">MariaDB</span><span class="badge bg-light text-dark border me-1 mb-1">MySQL</span><span class="badge bg-light text-dark border me-1 mb-1">MongoDB</span><span class="badge bg-light text-dark border me-1 mb-1">Diseño de bases de datos relacionales</span><span class="badge bg-light text-dark border me-1 mb-1">Consultas SQL</span>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+            <article class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="h6 text-uppercase text-muted mb-3">Infraestructura</h3>
+                    <span class="badge bg-light text-dark border me-1 mb-1">Linux (Debian/Ubuntu)</span><span class="badge bg-light text-dark border me-1 mb-1">Apache</span><span class="badge bg-light text-dark border me-1 mb-1">Tomcat</span><span class="badge bg-light text-dark border me-1 mb-1">Git</span>
+                </div>
+            </article>
+        </div>
+        <div class="col-12">
+            <article class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="h6 text-uppercase text-muted text-center mb-3">Dominios de experiencia</h3>
+                    <div class="text-center"><span class="badge bg-primary me-1 mb-1">Sistemas administrativos</span><span class="badge bg-primary me-1 mb-1">Ventas</span><span class="badge bg-primary me-1 mb-1">Inventarios</span><span class="badge bg-primary me-1 mb-1">Usuarios, roles y permisos</span><span class="badge bg-primary me-1 mb-1">Paneles administrativos</span><span class="badge bg-primary me-1 mb-1">Sitios corporativos</span></div>
+                </div>
+            </article>
+        </div>
+                    <!-- HABILIDADES:FIN -->
+                </div>
             </div>
         </section>
 
         <section id="formacion" class="py-5 bg-light">
             <div class="container">
                 <h2 class="text-center mb-5">Formación</h2>
-                <div class="row" id="listaFormacion"></div>
+                <div class="row" id="listaFormacion">
+                    <!-- FORMACION:INICIO -->
+<div class="col-md-12 mb-4">
+            <article class="card h-100 shadow-sm border-0 text-center">
+                <div class="card-body">
+                    <img src="img/iese.png" alt="" class="formacion-logo img-fluid mb-3" width="160" height="100" loading="lazy">
+                    <h3 class="h5 card-title">Ingeniería en Sistemas Computacionales</h3>
+                    <p class="text-muted mb-0">Instituto de Estudios Superiores del Estado (IESE)<br>2008 – 2013</p>
+                </div>
+            </article>
+        </div>
+                    <!-- FORMACION:FIN -->
+                </div>
             </div>
         </section>
 
         <section id="proyectos" class="py-5">
             <div class="container">
                 <h2 class="text-center mb-5">Proyectos</h2>
-                <div class="row" id="listaProyectos"></div>
+                <p class="lead text-center mx-auto mb-4 proyectos-intro">
+                    Una selección de sistemas empresariales, aplicaciones web y soluciones digitales que he desarrollado.
+                </p>
+                <div class="proyectos-buscador mb-4">
+                    <label class="form-label fw-semibold" for="buscarProyectos">Buscar proyectos</label>
+                    <input class="form-control" id="buscarProyectos" type="search"
+                        placeholder="Prueba con Java, inventario o sistemas web" aria-describedby="estadoBusqueda">
+                    <p class="small text-muted mt-2 mb-0" id="estadoBusqueda" aria-live="polite"></p>
+                </div>
+                <div class="row" id="listaProyectos">
+                    <!-- PROYECTOS:INICIO -->
+<div class="col-lg-6 mb-4">
+
+                <article class="card proyecto-card shadow-sm border-0 h-100"
+                    aria-label="BMC Amozoc">
+
+                    <img
+                        src="img/proyectos/bmc-amozoc.png"
+                        class="card-img-top proyecto-card-img"
+                        alt="Captura del proyecto BMC Amozoc"
+                        width="800"
+                        height="450"
+                        loading="lazy">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title h4 mb-2">
+                            BMC Amozoc
+                        </h3>
+
+                        <div class="mb-3">
+
+                            <div class="small text-muted">Líder de Proyecto y Desarrollador Full Stack</div>
+
+                            <div class="small text-muted">2025-08 – 2025-10</div>
+
+                            <span class="badge bg-success">En producción</span>
+
+                        </div>
+
+
+                                <div class="alert alert-light py-2">
+                                    <strong>Problema</strong><br>
+                                    El cliente necesitaba mostrar sus productos y servicios en línea y administrar el contenido sin depender de terceros.
+                                </div>
+
+
+                        <p class="card-text flex-grow-1">
+                            Desarrollo de un sitio corporativo con panel administrativo. Backend desarrollado con Node.js y GraphQL, base de datos MariaDB y despliegue en Debian utilizando Apache.
+                        </p>
+
+
+                                <div class="alert alert-success py-2">
+                                    <strong>Resultado</strong><br>
+                                    Sitio web en producción con administración autónoma del contenido.
+                                </div>
+
+
+                        <div class="mb-3">
+                            <span class="badge bg-light text-dark border me-1 mb-1">Apache</span><span class="badge bg-light text-dark border me-1 mb-1">Debian</span><span class="badge bg-light text-dark border me-1 mb-1">Git</span><span class="badge bg-light text-dark border me-1 mb-1">GraphQL</span><span class="badge bg-light text-dark border me-1 mb-1">JavaScript</span><span class="badge bg-light text-dark border me-1 mb-1">MariaDB</span><span class="badge bg-light text-dark border me-1 mb-1">Node.js</span>
+                        </div>
+
+
+            <a href="https://bmc-amozoc.com.mx/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary mt-auto align-self-start">
+                Ver proyecto
+            </a>
+
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="col-lg-6 mb-4">
+
+                <article class="card proyecto-card shadow-sm border-0 h-100"
+                    aria-label="ServES">
+
+                    <img
+                        src="img/proyectos/serves.png"
+                        class="card-img-top proyecto-card-img"
+                        alt="Captura del proyecto ServES"
+                        width="800"
+                        height="450"
+                        loading="lazy">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title h4 mb-2">
+                            ServES
+                        </h3>
+
+                        <div class="mb-3">
+
+                            <div class="small text-muted">Programador Full Stack</div>
+
+                            <div class="small text-muted">2022-01-30 – 2025-10-06</div>
+
+                            <span class="badge bg-success">En uso</span>
+
+                        </div>
+
+
+                                <div class="alert alert-light py-2">
+                                    <strong>Problema</strong><br>
+                                    Administrar los servicios especializados prestados a estaciones de servicio mediante un sistema centralizado.
+                                </div>
+
+
+                        <p class="card-text flex-grow-1">
+                            Desarrollo de la lógica de negocio con Java y Spring Boot, implementación de GraphQL, MariaDB y mantenimiento del sistema en producción.
+                        </p>
+
+
+                                <div class="alert alert-success py-2">
+                                    <strong>Resultado</strong><br>
+                                    Sistema utilizado diariamente para la gestión y seguimiento de servicios especializados.
+                                </div>
+
+
+                        <div class="mb-3">
+                            <span class="badge bg-light text-dark border me-1 mb-1">Git</span><span class="badge bg-light text-dark border me-1 mb-1">GraphQL</span><span class="badge bg-light text-dark border me-1 mb-1">Java</span><span class="badge bg-light text-dark border me-1 mb-1">JavaScript</span><span class="badge bg-light text-dark border me-1 mb-1">MariaDB</span><span class="badge bg-light text-dark border me-1 mb-1">Maven</span><span class="badge bg-light text-dark border me-1 mb-1">Spring Boot</span>
+                        </div>
+
+
+            <a href="https://serves.metrologiaaplicada.com/ServesTodo/serves_vistas/login.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary mt-auto align-self-start">
+                Ver proyecto
+            </a>
+
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="col-lg-6 mb-4">
+
+                <article class="card proyecto-card shadow-sm border-0 h-100"
+                    aria-label="Sistema de Inventario de Equipo de Cómputo">
+
+                    <img
+                        src="img/proyectos/default.png"
+                        class="card-img-top proyecto-card-img"
+                        alt="Captura del proyecto Sistema de Inventario de Equipo de Cómputo"
+                        width="800"
+                        height="450"
+                        loading="lazy">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title h4 mb-2">
+                            Sistema de Inventario de Equipo de Cómputo
+                        </h3>
+
+                        <div class="mb-3">
+
+                            <div class="small text-muted">Pasante de Desarrollo de Sistemas</div>
+
+                            <div class="small text-muted">2012 – 2013</div>
+
+                            <span class="badge bg-primary">Implementado</span>
+
+                        </div>
+
+
+                                <div class="alert alert-light py-2">
+                                    <strong>Problema</strong><br>
+                                    La institución necesitaba controlar el inventario y el estado de los equipos de cómputo en cada aula.
+                                </div>
+
+
+                        <p class="card-text flex-grow-1">
+                            Aplicación de escritorio desarrollada en C# con MySQL, incluyendo módulos de usuarios, roles, permisos y control de mantenimiento.
+                        </p>
+
+
+                                <div class="alert alert-success py-2">
+                                    <strong>Resultado</strong><br>
+                                    Sistema implementado para el control del inventario y seguimiento del estado de los equipos por responsables de grupo y docentes.
+                                </div>
+
+
+                        <div class="mb-3">
+                            <span class="badge bg-light text-dark border me-1 mb-1">C#</span><span class="badge bg-light text-dark border me-1 mb-1">MySQL</span>
+                        </div>
+
+
+            <a href="https://jesusrldev.github.io/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary mt-auto align-self-start">
+                Ver proyecto
+            </a>
+
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="col-lg-6 mb-4">
+
+                <article class="card proyecto-card shadow-sm border-0 h-100"
+                    aria-label="Sala de Computación para Escuela Primaria">
+
+                    <img
+                        src="img/proyectos/esc-prim-emancipacion.jpeg"
+                        class="card-img-top proyecto-card-img"
+                        alt="Captura del proyecto Sala de Computación para Escuela Primaria"
+                        width="800"
+                        height="450"
+                        loading="lazy">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title h4 mb-2">
+                            Sala de Computación para Escuela Primaria
+                        </h3>
+
+                        <div class="mb-3">
+
+                            <div class="small text-muted">Ingeniero de Sistemas</div>
+
+                            <div class="small text-muted">2024-01-04 – 2025-10-06</div>
+
+                            <span class="badge bg-primary">Implementado</span>
+
+                        </div>
+
+
+                                <div class="alert alert-light py-2">
+                                    <strong>Problema</strong><br>
+                                    La escuela no contaba con una sala de computación, limitando el acceso de los estudiantes a recursos digitales.
+                                </div>
+
+
+                        <p class="card-text flex-grow-1">
+                            Implementación de una sala de computación equipada con computadoras y software educativo, capacitación al personal docente y configuración de la red local.
+                        </p>
+
+
+                                <div class="alert alert-success py-2">
+                                    <strong>Resultado</strong><br>
+                                    Sala de computación operativa, mejorando el aprendizaje de los estudiantes y facilitando la integración de la tecnología en la enseñanza.
+                                </div>
+
+
+                        <div class="mb-3">
+                            <span class="badge bg-light text-dark border me-1 mb-1">Cableado estructurado</span><span class="badge bg-light text-dark border me-1 mb-1">Computadoras</span><span class="badge bg-light text-dark border me-1 mb-1">Software educativo</span>
+                        </div>
+
+
+            <a href="https://jesusrldev.github.io/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary mt-auto align-self-start">
+                Ver proyecto
+            </a>
+
+
+                    </div>
+
+                </article>
+
+            </div>
+                    <!-- PROYECTOS:FIN -->
+                </div>
             </div>
         </section>
 
@@ -228,7 +647,7 @@
                     <path
                         d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
                 </svg>
-                <a href="https://wa.me/qr/3GSEZBKUOVZTL1" target="_blank">238 209 2991</a>
+                <a href="https://wa.me/qr/3GSEZBKUOVZTL1" target="_blank" rel="noopener noreferrer">238 209 2991</a>
             </div>
 
             <!-- TELÉFONO -->
@@ -260,13 +679,13 @@
                     <path
                         d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.18.82a7.52 7.52 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.51-1.04 2.18-.82 2.18-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8" />
                 </svg>
-                <a href="https://github.com/JesusRLdev" target="_blank">github.com/JesusRLdev</a>
+                <a href="https://github.com/JesusRLdev" target="_blank" rel="noopener noreferrer">github.com/JesusRLdev</a>
             </div>
 
         </div>
 
         <div class="text-center mt-4 small opacity-75">
-            © 2026 Jesús Ramírez León - Todos los derechos reservados
+            © <span id="anioActual">2026</span> Jesús Ramírez León. Todos los derechos reservados.
         </div>
 
     </footer>
