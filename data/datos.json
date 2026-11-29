@@ -133,6 +133,12 @@
         "nivel": "Avanzado",
         "proyectos": 2,
         "evidencia": "ServES · BMC Amozoc"
+      },
+      {
+        "nombre": "C#",
+        "nivel": "Intermedio",
+        "proyectos": 1,
+        "evidencia": "Sistema de Inventario de Equipo de Cómputo"
       }
     ],
     "backend": [
@@ -140,7 +146,8 @@
       "Spring Boot",
       "Node.js",
       "GraphQL",
-      "Maven"
+      "Maven",
+      "C#"
     ],
     "frontend": [
       "JavaScript",
