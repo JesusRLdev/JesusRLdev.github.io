@@ -85,6 +85,56 @@
     }
   ],
   "habilidades": {
+    "metricas": [
+      {
+        "nombre": "Java",
+        "nivel": "Avanzado",
+        "proyectos": 1,
+        "evidencia": "ServES"
+      },
+      {
+        "nombre": "Spring Boot",
+        "nivel": "Avanzado",
+        "proyectos": 1,
+        "evidencia": "ServES"
+      },
+      {
+        "nombre": "Node.js",
+        "nivel": "Avanzado",
+        "proyectos": 1,
+        "evidencia": "BMC Amozoc"
+      },
+      {
+        "nombre": "GraphQL",
+        "nivel": "Avanzado",
+        "proyectos": 2,
+        "evidencia": "ServES · BMC Amozoc"
+      },
+      {
+        "nombre": "JavaScript",
+        "nivel": "Avanzado",
+        "proyectos": 2,
+        "evidencia": "ServES · BMC Amozoc"
+      },
+      {
+        "nombre": "MariaDB",
+        "nivel": "Avanzado",
+        "proyectos": 2,
+        "evidencia": "ServES · BMC Amozoc"
+      },
+      {
+        "nombre": "Linux",
+        "nivel": "Avanzado",
+        "proyectos": 2,
+        "evidencia": "ServES · BMC Amozoc"
+      },
+      {
+        "nombre": "Git",
+        "nivel": "Avanzado",
+        "proyectos": 2,
+        "evidencia": "ServES · BMC Amozoc"
+      }
+    ],
     "backend": [
       "Java",
       "Spring Boot",

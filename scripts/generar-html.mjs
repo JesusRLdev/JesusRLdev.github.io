@@ -44,6 +44,23 @@ function renderFormacion(formacion = []) {
 }
 
 function renderHabilidades(habilidades = {}) {
+    const metricas = (habilidades.metricas || []).map(item => `
+        <div class="col-sm-6 col-lg-3 mb-3">
+            <article class="habilidad-metrica card h-100 border-0">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start gap-2">
+                        <h3 class="h6 mb-2">${escapeHtml(item.nombre)}</h3>
+                        <span class="badge bg-primary">${escapeHtml(item.nivel)}</span>
+                    </div>
+                    <p class="habilidad-proyectos mb-2">
+                        <strong>${escapeHtml(String(item.proyectos))}</strong>
+                        ${item.proyectos === 1 ? 'proyecto relacionado' : 'proyectos relacionados'}
+                    </p>
+                    <p class="small text-muted mb-0">${escapeHtml(item.evidencia)}</p>
+                </div>
+            </article>
+        </div>`).join('');
+
     const categorias = [
         ['backend', 'Backend'],
         ['frontend', 'Frontend'],
@@ -65,7 +82,16 @@ function renderHabilidades(habilidades = {}) {
         `<span class="badge bg-primary me-1 mb-1">${escapeHtml(item)}</span>`
     ).join('');
 
-    return `${tarjetas}
+    return `<div class="col-12 mb-4">
+            <article class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="h5 text-center mb-1">Competencias principales</h3>
+                    <p class="text-center text-muted small mb-4">Nivel declarado y respaldo de proyectos demostrables</p>
+                    <div class="row">${metricas}</div>
+                </div>
+            </article>
+        </div>
+        ${tarjetas}
         <div class="col-12">
             <article class="card shadow-sm border-0">
                 <div class="card-body">
