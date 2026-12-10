@@ -1,7 +1,6 @@
 import { escapeHtml, safeExternalUrl } from './html.js';
 
 export default class Proyectos {
-
     constructor(datos = {}) {
         this.nombre = datos.nombre ?? '';
         this.rol = datos.rol ?? '';
@@ -14,127 +13,88 @@ export default class Proyectos {
             ? datos.tecnologias
             : (datos.tecnologias ? [datos.tecnologias] : []);
         this.imagen = datos.imagen || 'img/proyectos/default.png';
+        this.imagenAlt = datos.imagenAlt || `Vista del proyecto ${this.nombre}`;
         this.url = datos.url ?? '';
+        this.id = `proyecto-${this.nombre.normalize('NFD').replace(/\p{Diacritic}/gu, '')
+            .toLocaleLowerCase('es').replace(/[^a-z0-9]+/g, '-')}`;
     }
 
     crearBadgesTecnologias() {
-        if (!this.tecnologias.length) return '';
-
         return this.tecnologias
             .slice()
             .sort((a, b) => a.localeCompare(b, 'es'))
-            .map(tecnologia =>
-                `<span class="badge bg-light text-dark border me-1 mb-1">${escapeHtml(tecnologia)}</span>`
-            )
+            .map(tecnologia => `<span>${escapeHtml(tecnologia)}</span>`)
             .join('');
     }
 
     crearEstado() {
-
         if (!this.estado) return '';
 
         const clase = {
-            'En producción': 'success',
-            'En uso': 'success',
-            'Implementado': 'primary',
-            'Finalizado': 'secondary'
-        }[this.estado] || 'secondary';
+            'En producción': 'status-live',
+            'En uso': 'status-live',
+            'Implementado': 'status-done',
+            'Finalizado': 'status-done'
+        }[this.estado] || 'status-default';
 
-        return `<span class="badge bg-${clase}">${escapeHtml(this.estado)}</span>`;
+        return `<span class="project-status ${clase}">${escapeHtml(this.estado)}</span>`;
     }
 
     crearBoton() {
-
         const url = safeExternalUrl(this.url);
+        if (!url) return '<span class="project-private">Proyecto privado</span>';
 
-        if (!url) {
-            return `
-                <span class="badge bg-secondary mt-auto align-self-start">
-                    Proyecto privado
-                </span>
-            `;
-        }
+        return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"
+            class="project-external">Visitar sitio <span aria-hidden="true">↗</span></a>`;
+    }
 
+    crearDetalle() {
         return `
-            <a href="${escapeHtml(url)}"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="btn btn-primary mt-auto align-self-start">
-                Ver proyecto
-            </a>
-        `;
+            <template class="detail-template" id="detalle-${this.id}">
+                ${this.problema ? `<section class="project-detail-block"><h3>El reto</h3><p>${escapeHtml(this.problema)}</p></section>` : ''}
+                <section class="project-detail-block"><h3>La solución</h3><p>${escapeHtml(this.descripcion)}</p></section>
+                ${this.resultado ? `<section class="project-detail-block"><h3>El resultado</h3><p>${escapeHtml(this.resultado)}</p></section>` : ''}
+                <section class="project-detail-block"><h3>Tecnologías</h3><div class="detail-tags">${this.crearBadgesTecnologias()}</div></section>
+            </template>`;
     }
 
     crearCard() {
-
         return `
-            <div class="col-lg-6 mb-4">
-
-                <article class="card proyecto-card shadow-sm border-0 h-100"
-                    aria-label="${escapeHtml(this.nombre)}">
-
-                    <img
-                        src="${escapeHtml(this.imagen)}"
-                        class="card-img-top proyecto-card-img"
-                        alt="Captura del proyecto ${escapeHtml(this.nombre)}"
-                        width="800"
-                        height="450"
-                        loading="lazy">
-
-                    <div class="card-body d-flex flex-column">
-
-                        <h3 class="card-title h4 mb-2">
-                            ${escapeHtml(this.nombre)}
-                        </h3>
-
-                        <div class="mb-3">
-
-                            ${this.rol
-                                ? `<div class="small text-muted">${escapeHtml(this.rol)}</div>`
-                                : ''}
-
-                            ${this.periodo
-                                ? `<div class="small text-muted">${escapeHtml(this.periodo)}</div>`
-                                : ''}
-
-                            ${this.crearEstado()}
-
+            <article class="project-card" aria-label="${escapeHtml(this.nombre)}">
+                <img src="${escapeHtml(this.imagen)}" class="project-image"
+                    alt="${escapeHtml(this.imagenAlt)}"
+                    width="800" height="450" loading="lazy">
+                <div class="project-card-body">
+                    <div class="project-card-heading">
+                        <div>
+                            <h4>${escapeHtml(this.nombre)}</h4>
+                            <p>${escapeHtml(this.rol)}</p>
                         </div>
-
-                        ${this.problema
-                            ? `
-                                <div class="alert alert-light py-2">
-                                    <strong>Problema</strong><br>
-                                    ${escapeHtml(this.problema)}
-                                </div>
-                              `
-                            : ''}
-
-                        <p class="card-text flex-grow-1">
-                            ${escapeHtml(this.descripcion)}
-                        </p>
-
-                        ${this.resultado
-                            ? `
-                                <div class="alert alert-success py-2">
-                                    <strong>Resultado</strong><br>
-                                    ${escapeHtml(this.resultado)}
-                                </div>
-                              `
-                            : ''}
-
-                        <div class="mb-3">
-                            ${this.crearBadgesTecnologias()}
-                        </div>
-
-                        ${this.crearBoton()}
-
+                        ${this.crearEstado()}
                     </div>
-
-                </article>
-
-            </div>
-        `;
+                    <div class="project-card-footer">
+                        <button class="detail-link" type="button" data-detail-target="detalle-${this.id}">
+                            Conocer el proyecto <span aria-hidden="true">→</span>
+                        </button>
+                        ${this.crearBoton()}
+                    </div>
+                </div>
+                ${this.crearDetalle()}
+            </article>`;
     }
 
+    crearDestacado(indice) {
+        return `
+            <button class="featured-card" type="button" data-detail-target="detalle-${this.id}">
+                <img src="${escapeHtml(this.imagen)}" alt="" width="800" height="450" loading="lazy">
+                <span class="featured-overlay"></span>
+                <span class="featured-copy">
+                    <small>${escapeHtml(this.estado || 'Proyecto')} · 0${indice + 1}</small>
+                    <strong>${escapeHtml(this.nombre)}</strong>
+                    <span>${escapeHtml(this.rol)}</span>
+                </span>
+                <span class="featured-arrow" aria-hidden="true">↗</span>
+            </button>
+        `;
+    }
 }

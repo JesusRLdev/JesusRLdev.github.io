@@ -9,6 +9,8 @@ export function escapeHtml(value = '') {
 }
 
 export function safeExternalUrl(value = '') {
+    if (!value.trim()) return '';
+
     try {
         const url = new URL(value, 'https://jesusrldev.github.io/');
         return ['http:', 'https:'].includes(url.protocol) ? url.href : '';

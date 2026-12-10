@@ -62,18 +62,6 @@
         "Desarrollo de módulos de usuarios, roles y permisos.",
         "Diseño e implementación de la base de datos relacional con MySQL."
       ]
-    },
-    {
-      "empresa": "Olamtex S.A. de C.V.",
-      "cargo": "Supervisor de Producción",
-      "periodo": "2026 – Actualidad",
-      "ubicacion": "Tehuacán, Puebla",
-      "logros": [
-        "Supervisión de operarios del área de producción.",
-        "Supervisión del funcionamiento de la maquinaria y los equipos de producción.",
-        "Elaboración de reportes de productividad durante el turno.",
-        "Administración y asignación de tareas a los operarios."
-      ]
     }
   ],
   "formacion": [
@@ -231,7 +219,8 @@
         "C#",
         "MySQL"
       ],
-      "imagen": "img/proyectos/default.png",
+      "imagen": "img/proyectos/inventario-computo.svg",
+      "imagenAlt": "Ilustración conceptual del sistema de inventario de equipos de cómputo con su listado y estados.",
       "url": ""
     },
     {
