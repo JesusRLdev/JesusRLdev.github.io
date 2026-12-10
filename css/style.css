@@ -778,6 +778,12 @@ input:focus-visible {
     font-size: 10px;
 }
 
+.detail-external {
+    display: inline-flex;
+    margin-top: 16px;
+    text-decoration: none;
+}
+
 .skills-layout {
     display: grid;
     gap: 12px;

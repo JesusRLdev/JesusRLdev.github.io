@@ -19,6 +19,9 @@ function fechaInicio(periodo = '') {
 
 function renderExperiencia(experiencia = []) {
     const masRecientesPrimero = [...experiencia].sort((a, b) => {
+        if (a.destacado !== b.destacado) {
+            return a.destacado ? -1 : 1;
+        }
         return fechaInicio(b.periodo) - fechaInicio(a.periodo);
     });
 
@@ -39,6 +42,7 @@ function renderExperiencia(experiencia = []) {
             <template class="detail-template" id="detalle-experiencia-${index}">
                 <p class="detail-subtitle">${escapeHtml(item.empresa)} · ${escapeHtml(item.periodo)}</p>
                 <ul class="detail-list">${(item.logros || []).map(logro => `<li>${escapeHtml(logro)}</li>`).join('')}</ul>
+                ${item.sitio ? `<a class="detail-link detail-external" href="${escapeHtml(safeExternalUrl(item.sitio))}" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>` : ''}
             </template>
         </article>`).join('');
 }

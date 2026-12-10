@@ -1,6 +1,20 @@
 {
   "experiencia": [
     {
+      "empresa": "Dharma Software / dharma GPL · Freelance",
+      "cargo": "Fundador y Desarrollador Full Stack",
+      "periodo": "2013-03 – Actualidad",
+      "ubicacion": "Tehuacán, Puebla",
+      "destacado": true,
+      "sitio": "https://jesusrldev.github.io/dharma-software/",
+      "logros": [
+        "Consultoría, diseño y entrega de sistemas web a medida y sitios corporativos para pymes e instituciones en Tehuacán y Puebla.",
+        "Arquitectura de bases de datos relacionales (MariaDB / MySQL) y desarrollo de APIs seguras con Java, Spring Boot, Node.js y GraphQL.",
+        "Creación de paneles administrativos autogestionables con control de usuarios, roles y permisos para reducir la dependencia técnica del cliente.",
+        "Administración de servidores Linux (Debian/Ubuntu), despliegues en producción con Apache/Tomcat y soporte evolutivo continuo."
+      ]
+    },
+    {
       "empresa": "BMC Amozoc",
       "cargo": "Líder de Proyecto y Desarrollador Full Stack",
       "periodo": "2025-08 – 2025-10",
@@ -35,19 +49,6 @@
         "Diseño de nuevas tablas, relaciones y consultas SQL para nuevas funcionalidades.",
         "Mantenimiento evolutivo y correctivo de aplicaciones empresariales.",
         "Despliegue y mantenimiento de aplicaciones en servidores Ubuntu con Apache y Tomcat 7."
-      ]
-    },
-    {
-      "empresa": "Dharma Software / dharma GPL · Freelance",
-      "cargo": "Desarrollador Full Stack",
-      "periodo": "2013-03-14 – 2021-11-25",
-      "ubicacion": "Tehuacán, Puebla",
-      "logros": [
-        "Desarrollo e implementación de sistemas web a medida para clientes locales.",
-        "Diseño e implementación de bases de datos relacionales con MariaDB.",
-        "Despliegue y mantenimiento de aplicaciones en servidores Linux (Debian y Ubuntu) utilizando Apache.",
-        "Desarrollo de soluciones utilizando Java, Spring Boot, Node.js, GraphQL y JavaScript.",
-        "Implementación de paneles administrativos con autenticación, usuarios, roles y permisos."
       ]
     },
     {
