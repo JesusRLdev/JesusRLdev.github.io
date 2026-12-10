@@ -1,19 +1,6 @@
 {
   "experiencia": [
     {
-      "empresa": "Dharma Software / dharma GPL · Freelance",
-      "cargo": "Desarrollador Full Stack",
-      "periodo": "2013-03-14 – 2021-11-25",
-      "ubicacion": "Tehuacán, Puebla",
-      "logros": [
-        "Desarrollo e implementación de sistemas web a medida para clientes locales.",
-        "Diseño e implementación de bases de datos relacionales con MariaDB.",
-        "Despliegue y mantenimiento de aplicaciones en servidores Linux (Debian y Ubuntu) utilizando Apache.",
-        "Desarrollo de soluciones utilizando Java, Spring Boot, Node.js, GraphQL y JavaScript.",
-        "Implementación de paneles administrativos con autenticación, usuarios, roles y permisos."
-      ]
-    },
-    {
       "empresa": "BMC Amozoc",
       "cargo": "Líder de Proyecto y Desarrollador Full Stack",
       "periodo": "2025-08 – 2025-10",
@@ -23,6 +10,18 @@
         "Desarrollo del sitio corporativo con panel administrativo para la gestión de contenido.",
         "Implementación de módulos de autenticación, usuarios, roles y permisos.",
         "Despliegue de la aplicación en ambiente de producción."
+      ]
+    },
+    {
+      "empresa": "Escuela primaria Emancipación",
+      "cargo": "Ingeniero de Sistemas",
+      "periodo": "2024-01-04 – 2025-10-06",
+      "ubicacion": "Puebla, Puebla",
+      "logros": [
+        "Implementación de una sala de computación equipada con computadoras y software educativo.",
+        "Capacitación al personal docente para integrar la tecnología en sus métodos de enseñanza.",
+        "Cableado estructurado para conectar los equipos de cómputo.",
+        "Configuración de la red local y acceso a internet para los equipos de cómputo."
       ]
     },
     {
@@ -39,15 +38,16 @@
       ]
     },
     {
-      "empresa": "Escuela primaria Emancipación",
-      "cargo": "Ingeniero de Sistemas",
-      "periodo": "2024-01-04 – 2025-10-06",
-      "ubicacion": "Puebla, Puebla",
+      "empresa": "Dharma Software / dharma GPL · Freelance",
+      "cargo": "Desarrollador Full Stack",
+      "periodo": "2013-03-14 – 2021-11-25",
+      "ubicacion": "Tehuacán, Puebla",
       "logros": [
-        "Implementación de una sala de computación equipada con computadoras y software educativo.",
-        "Capacitación al personal docente para integrar la tecnología en sus métodos de enseñanza.",
-        "Cableado estructurado para conectar los equipos de cómputo.",
-        "Configuración de la red local y acceso a internet para los equipos de cómputo."
+        "Desarrollo e implementación de sistemas web a medida para clientes locales.",
+        "Diseño e implementación de bases de datos relacionales con MariaDB.",
+        "Despliegue y mantenimiento de aplicaciones en servidores Linux (Debian y Ubuntu) utilizando Apache.",
+        "Desarrollo de soluciones utilizando Java, Spring Boot, Node.js, GraphQL y JavaScript.",
+        "Implementación de paneles administrativos con autenticación, usuarios, roles y permisos."
       ]
     },
     {

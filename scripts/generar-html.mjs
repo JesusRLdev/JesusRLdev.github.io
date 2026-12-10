@@ -9,11 +9,17 @@ const data = JSON.parse(await readFile(resolve(root, 'data/datos.json'), 'utf8')
 const indexPath = resolve(root, 'index.html');
 const siteUrl = 'https://jesusrldev.github.io/';
 
+function fechaInicio(periodo = '') {
+    const coincidencia = periodo.match(/(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
+    if (!coincidencia) return 0;
+
+    const [, anio, mes = '01', dia = '01'] = coincidencia;
+    return Number(anio) * 10000 + Number(mes) * 100 + Number(dia);
+}
+
 function renderExperiencia(experiencia = []) {
     const masRecientesPrimero = [...experiencia].sort((a, b) => {
-        const anioA = Number(a.periodo.match(/\b\d{4}\b/)?.[0] || 0);
-        const anioB = Number(b.periodo.match(/\b\d{4}\b/)?.[0] || 0);
-        return anioB - anioA;
+        return fechaInicio(b.periodo) - fechaInicio(a.periodo);
     });
 
     return masRecientesPrimero.map((item, index) => `
